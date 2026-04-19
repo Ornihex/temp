@@ -1,0 +1,10 @@
+{
+  "name": "PIDORASNYA",
+  "description": " ТУТ ЛЮДЕЙ ЕБУТ",
+  "tags": ["game", "fun"],
+  "max_players": 10,
+  "visibility": {
+    "public":false,
+    "lan": true
+  },
+  "require_user_verification": false, "max_upload_in_kilobytes_per_second": 2000000000, "minimum_latency_in_ticks": 0 }
